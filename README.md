@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/ancalagon_logo.svg" alt="Ancalagon: a sleeping dragon curled along the DRAGON separator's design orbit" width="340"></p>
+
 # GEANT3 -> GEANT4 pilot: DRAGON separator optics + target/BGO + focal plane, visualized
 
 Scoped pilot for a full GEANT3 -> GEANT4 port of the DRAGON separator
